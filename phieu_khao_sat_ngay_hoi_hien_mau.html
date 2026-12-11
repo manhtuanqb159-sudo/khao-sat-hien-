@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#a90020">
+<title>Phiếu khảo sát Ngày hội hiến máu</title>
+<style>
+:root{--red:#a90020;--red2:#d7193f;--ink:#25232a;--muted:#6e6870;--paper:#fff;--bg:#fff5f5}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:radial-gradient(circle at 10% 5%,#ffe0e5 0,transparent 30%),linear-gradient(145deg,#fff8f8,#fcebed);display:flex;align-items:center;justify-content:center;padding:28px 16px}
+.wrap{width:min(100%,720px)}
+.hero{text-align:center;margin-bottom:26px}
+.mark{width:66px;height:66px;margin:0 auto 16px;border-radius:22px;background:var(--red);display:grid;place-items:center;color:white;font-size:31px;box-shadow:0 10px 24px #a9002030}
+.kicker{font-size:12px;letter-spacing:2.5px;font-weight:700;color:var(--red);text-transform:uppercase;margin:0 0 10px}
+h1{font-size:clamp(25px,5vw,38px);line-height:1.16;margin:0 auto 12px;color:#8e001b;font-weight:800}
+.sub{font-size:15px;line-height:1.6;color:var(--muted);margin:0}
+.panel{background:#ffffffd9;border:1px solid #f4d9de;border-radius:24px;padding:clamp(18px,4vw,30px);box-shadow:0 18px 50px #7c001414}
+.panel-title{font-size:14px;font-weight:700;color:#75656a;margin:0 0 16px}
+.options{display:grid;gap:12px}
+a.option{display:flex;align-items:center;gap:15px;padding:17px 18px;border:1px solid #f0d5da;border-radius:16px;background:#fff;color:inherit;text-decoration:none;transition:.18s ease}
+a.option:hover{transform:translateY(-2px);border-color:#d7193f;box-shadow:0 9px 22px #a9002014}
+.num{width:42px;height:42px;flex:0 0 42px;border-radius:13px;display:grid;place-items:center;background:#fff0f2;color:var(--red);font-weight:800}
+.copy{flex:1;min-width:0}
+.copy small{display:block;color:#8a747a;font-size:11px;letter-spacing:1px;text-transform:uppercase;margin-bottom:5px}
+.copy strong{display:block;font-size:15px;line-height:1.35;color:#34282c}
+.arrow{font-size:23px;color:var(--red);padding-left:4px}
+footer{text-align:center;color:#9a858b;font-size:12px;line-height:1.5;margin:18px 8px 0}
+@media(max-width:480px){body{padding:22px 13px}.panel{border-radius:20px}a.option{padding:15px 13px;gap:12px}.copy strong{font-size:14px}.num{width:38px;height:38px;flex-basis:38px}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header class="hero">
+    <div class="mark" aria-hidden="true">♥</div>
+    <p class="kicker">Ngày hội hiến máu</p>
+    <h1>PHIẾU KHẢO SÁT<br>NGÀY HỘI HIẾN MÁU</h1>
+    <p class="sub">Vui lòng chọn đúng nhóm đối tượng để thực hiện phiếu khảo sát.</p>
+  </header>
+  <section class="panel" aria-label="Các phiếu khảo sát">
+    <p class="panel-title">CHỌN ĐỐI TƯỢNG KHẢO SÁT</p>
+    <nav class="options">
+      <a class="option" href="https://forms.gle/YcHgjC4BJGSm7RT3A" target="_blank" rel="noopener noreferrer">
+        <span class="num">01</span><span class="copy"><small>Phiếu khảo sát 01</small><strong>Dành cho ĐƠN VỊ / ĐỊA PHƯƠNG HƯỞNG THỤ</strong></span><span class="arrow">›</span>
+      </a>
+      <a class="option" href="https://forms.gle/DsiQ3Mop4Sq65hGaA" target="_blank" rel="noopener noreferrer">
+        <span class="num">02</span><span class="copy"><small>Phiếu khảo sát 02</small><strong>Dành cho NGƯỜI HƯỞNG THỤ</strong></span><span class="arrow">›</span>
+      </a>
+      <a class="option" href="https://forms.gle/fEwY7yijrWu7bmkp7" target="_blank" rel="noopener noreferrer">
+        <span class="num">03</span><span class="copy"><small>Phiếu khảo sát 03</small><strong>Dành cho CÁN BỘ, GIẢNG VIÊN THAM GIA</strong></span><span class="arrow">›</span>
+      </a>
+      <a class="option" href="https://forms.gle/CyyrGKxBKTcmXFfZ9" target="_blank" rel="noopener noreferrer">
+        <span class="num">04</span><span class="copy"><small>Phiếu khảo sát 04</small><strong>Dành cho SINH VIÊN THAM GIA</strong></span><span class="arrow">›</span>
+      </a>
+    </nav>
+  </section>
+  <footer>Xin cảm ơn bạn đã dành thời gian tham gia khảo sát.<br>Mỗi sự sẻ chia góp phần lan tỏa nghĩa cử hiến máu nhân đạo.</footer>
+</main>
+</body>
+</html>
